@@ -1,0 +1,5 @@
+Algorithm,Accuracy (%),Phishing Precision (%),Phishing Recall (%),F1 Score (%),ROC-AUC (%),PR-AUC (%)
+Random Forest,72.09,62.83,90.71,74.24,82.96,76.71
+Decision Tree,71.69,62.36,91.12,74.05,82.87,76.67
+Logistic Regression,69.56,60.27,91.94,72.81,77.22,66.07
+SVM,58.12,51.43,99.18,67.74,76.76,64.95
